@@ -1,1 +1,1 @@
-* [[Home]] [:pencil:](https://github.com/kou-yeung/ToyBox/wiki)
+* [[Home]] [:pencil:](https://github.com/kou-yeung/ToyBox/wiki/_edit)
